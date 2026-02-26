@@ -1,0 +1,17 @@
+password for the backend : POST@info#box2024
+
+  ┌──────────┬─────────────────────────┐
+  │  Field   │          Value          │
+  ├──────────┼─────────────────────────┤
+  │ Username │ test.user               │
+  ├──────────┼─────────────────────────┤
+  │ Password │ Test@1234               │
+  ├──────────┼─────────────────────────┤
+  │ Email    │ test.user@infobhoomi.lk │
+  ├──────────┼─────────────────────────┤
+  │ Role     │ super_admin  
+
+commands:\
+
+PS C:\InfoBhoomi\InfoBhoomi_Backend_dev2> myenv\Scripts\Activate.ps1^C
+PS C:\InfoBhoomi\InfoBhoomi_Backend_dev2> & c:\InfoBhoomi\InfoBhoomi_Backend_dev2\venv\Scripts\Activate.ps1
